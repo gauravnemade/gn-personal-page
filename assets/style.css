@@ -102,4 +102,6 @@ footer { border-top: 1px solid var(--faint); color: var(--muted); font-size: 14p
   .intro { grid-template-columns: 1fr; }
   .intro img { max-width: 200px; margin: 0 auto; }
   .brand { display: none; }
+  .topbar .wrap { height: auto; padding-block: 8px; }
+  .nav { flex-wrap: wrap; overflow-x: visible; }
 }
