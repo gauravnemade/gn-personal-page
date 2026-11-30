@@ -48,9 +48,11 @@ a:hover { border-bottom-color: var(--link); }
 .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 16px; }
 
 /* Top bar */
+.logo { display: block; width: 32px; height: 32px; }
+.brand:hover .logo { opacity: .75; }
 .topbar { border-bottom: 1px solid var(--faint); }
 .topbar .wrap { display: flex; align-items: center; justify-content: space-between; height: 52px; gap: 12px; }
-.brand { font-weight: 700; letter-spacing: 0.02em; color: var(--text); border: 0; white-space: nowrap; }
+.brand { display: flex; align-items: center; flex: none; color: var(--text); border: 0; white-space: nowrap; }
 .nav { display: flex; gap: 4px; overflow-x: auto; }
 .nav a { color: var(--muted); border: 0; padding: 4px 8px; border-radius: 6px; font-size: 14px; white-space: nowrap; }
 .nav a:hover, .nav a[aria-current="page"] { color: var(--text); background: var(--card-hover); }
