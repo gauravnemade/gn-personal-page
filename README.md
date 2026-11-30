@@ -8,7 +8,7 @@ Personal website for Gaurav Nemade. It's a plain static site (HTML + CSS, no bui
 index.html            Home
 media/index.html      Media & Publications
 bookshelf/index.html  Bookshelf & Interests
-musings/index.html    Musings (+ lessons-from-yc/)
+musings/index.html    Musings
 assets/style.css      Shared styles (light + dark mode)
 assets/gaurav.png     Profile photo
 CNAME                 Custom domain for GitHub Pages
