@@ -55,6 +55,7 @@ a:hover { border-bottom-color: var(--link); }
 .brand { display: flex; align-items: center; flex: none; color: var(--text); border: 0; white-space: nowrap; }
 .nav { display: flex; gap: 4px; overflow-x: auto; }
 .nav a { color: var(--muted); border: 0; padding: 4px 8px; border-radius: 6px; font-size: 14px; white-space: nowrap; }
+.nav .sm { display: none; }
 .nav a:hover, .nav a[aria-current="page"] { color: var(--text); background: var(--card-hover); }
 
 main.wrap { padding-top: 48px; padding-bottom: 64px; }
@@ -106,6 +107,8 @@ footer { border-top: 1px solid var(--faint); color: var(--muted); font-size: 14p
   .cards, .grid-2 { grid-template-columns: 1fr; }
   .intro { grid-template-columns: 1fr; }
   .intro img { max-width: 200px; margin: 0 auto; }
-  .topbar .wrap { height: auto; padding-block: 8px; }
-  .nav { flex-wrap: wrap; overflow-x: visible; }
+  .nav { gap: 0; }
+  .nav a { padding: 6px 8px; font-size: 15px; }
+  .nav .lg { display: none; }
+  .nav .sm { display: inline; }
 }
